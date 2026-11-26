@@ -1,0 +1,28 @@
+name: fitflow
+description: FitFlow - App de fitness con sensores (huella, podómetro, acelerómetro, giroscopio) y GPS.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  local_auth: ^2.3.0          # Autenticación biométrica (huella)
+  pedometer: ^4.1.1           # Podómetro (STEP_COUNTER)
+  sensors_plus: ^6.0.1        # Acelerómetro y giroscopio
+  geolocator: ^13.0.2         # GPS
+  permission_handler: ^11.3.1 # Permisos en tiempo de ejecución
+  flutter_map: ^7.0.2         # Mapa interactivo (OpenStreetMap)
+  latlong2: ^0.9.1
+  fl_chart: ^0.69.0           # Gráficos de actividad
+  shared_preferences: ^2.3.2  # Persistencia local de sesiones
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
